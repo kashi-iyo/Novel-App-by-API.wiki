@@ -1,1 +1,1 @@
-![NoveLife1](file:///Users/kashiyu/Desktop/%E4%BD%9C%E6%88%90%E7%89%A9%E3%80%80%E5%8B%95%E7%94%BB/%E3%83%9B%E3%82%9A%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA1.gif)Welcome to the Novel-App-by-API wiki!
+![NoveLife1]()Welcome to the Novel-App-by-API wiki!
